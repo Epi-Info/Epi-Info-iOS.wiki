@@ -60,3 +60,6 @@ In addition to the standard SQL language, this tool also offers a small set of a
 
 ![Import and Analyze](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9740.PNG)
 
+[Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
+[Store and Export Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Store-and-Export)<br>
+[Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
