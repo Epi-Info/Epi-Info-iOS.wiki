@@ -57,3 +57,7 @@ Specify a password for the encrypted data file to be created. This password will
 The dataset may be emailed to an address that can be read from a PC running desktop Epi Info, and then Epi Info can be used to import the data by clicking File-->Import data-->From mobile device... in the Epi Info 7 Enter module.
 
 ![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9725.PNG)
+
+[Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
+[Store and Export Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Store-and-Export)<br>
+[Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
