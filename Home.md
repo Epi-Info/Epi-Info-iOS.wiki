@@ -1,3 +1,4 @@
 # **Epi Info Companion App for iOS Tutorial**
 
 1. [Data Collection](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Data-Collection)
+3. [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
