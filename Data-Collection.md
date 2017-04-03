@@ -38,3 +38,6 @@ If there is a cloud data source for this form, then the cloud credentials may be
 
 ![Name the Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/NameTheForm.png)
 
+[Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)
+[Store and Export Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Store-and-Export)
+[Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
