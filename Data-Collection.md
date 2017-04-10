@@ -36,6 +36,8 @@ Open the file with Epi Info. The Epi Info app will start and display a screen sh
 
 If there is a cloud data source for this form, then the cloud credentials may be entered on the next screen. Otherwise, simply touch "Save" again. If there is no cloud data source, then all data will be stored on the iPhone or iPad only and may then be exported to a PC for aggregation and analysis.
 
+(Note: If this is a child form, place an underscore (_) at the beginning of the form's name.)
+
 ![Name the Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/NameTheForm.png)
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
