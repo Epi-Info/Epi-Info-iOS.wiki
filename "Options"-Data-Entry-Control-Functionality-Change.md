@@ -21,3 +21,5 @@ We can use the SQL Query and Update tool to address this issue by setting the co
 After submitting this update, another query will confirm that the changes have been made:
 
 ![2.0.4 Options Cield](https://github.com/zfj4/Epi-Info-iOS/blob/master/FixOptions5.PNG)
+
+[Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
