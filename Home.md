@@ -3,3 +3,5 @@
 1. [Data Collection](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Data-Collection)
 2. [Store and Export Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Store-and-Export)
 3. [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
+
+* [New Functionality in Options Fields](https://github.com/Epi-Info/Epi-Info-iOS/wiki/%22Options%22-Data-Entry-Control-Functionality-Change)
