@@ -1,6 +1,13 @@
 ## Change to Options Control Functionality from 2.0.4 to 3.0
 
+In versions 2.0.4 and earlier, Options fields do not offer a blank or empty choice. Upon opening the form or starting a new record, the first choice on the list is (or appears to be) selected:
+
 ![2.0.4 Options Cield](https://github.com/zfj4/Epi-Info-iOS/blob/master/FixOptions1.jpg)
+
+However, the value is not actually selected until the user interacts with the Picker. Unless the user moves the Picker away from (and then perhaps back to) the first item, a NULL value will be stored in the database upon saving the record.
+
+In versions 3.0 and later, Options fields **do** offer a blank choice. And a NULL database value will correspond to the blank Options item. So in this example, passively selecting "Left" in 2.0.4 will result in <blank> being selected in 3.0:
+
 ![2.0.4 Options Cield](https://github.com/zfj4/Epi-Info-iOS/blob/master/FixOptions2.jpg)
 ![2.0.4 Options Cield](https://github.com/zfj4/Epi-Info-iOS/blob/master/FixOptions3.PNG)
 ![2.0.4 Options Cield](https://github.com/zfj4/Epi-Info-iOS/blob/master/FixOptions4.PNG)
