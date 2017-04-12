@@ -10,7 +10,7 @@ In versions 3.0 and later, Options fields **do** offer a blank choice. And a NUL
 
 ![2.0.4 Options Cield](https://github.com/zfj4/Epi-Info-iOS/blob/master/FixOptions2.jpg)
 
-This may be clearly seen by using the SQL Query and Update tool, which was added in version 3.0. (See the [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data) tutorial for SQL instructions.) Notice that there are two records with NULL values and no record with a value of 0 (the value for the first choice in an Options field):
+This may be clearly seen by using the SQL Query and Update tool, which was added in version 3.0. (See the [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data#SQL) tutorial for SQL instructions.) Notice that there are two records with NULL values and no record with a value of 0 (the value for the first choice in an Options field):
 
 ![2.0.4 Options Cield](https://github.com/zfj4/Epi-Info-iOS/blob/master/FixOptions3.PNG)
 
