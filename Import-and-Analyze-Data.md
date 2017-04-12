@@ -52,7 +52,7 @@ Here are the results of this analysis of fictitious foodborne outbreak data. Tou
 
 ![Import and Analyze](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9738.PNG)
 
-#SQL
+== SQL ==
 Analyze Data also offers a SQL Tool for executing SQL queries and updates on existing data tables.
 
 ![Import and Analyze](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9739.PNG)
