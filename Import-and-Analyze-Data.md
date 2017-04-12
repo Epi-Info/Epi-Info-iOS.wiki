@@ -54,13 +54,12 @@ Here are the results of this analysis of fictitious foodborne outbreak data. Tou
 
 Analyze Data also offers a SQL Tool for executing SQL queries and updates on existing data tables.
 
-![Import and Analyze](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9739.PNG)
+<a name="SQL">![Import and Analyze](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9739.PNG)
 
 In addition to the standard SQL language, this tool also offers a small set of additional commands and functions. Touch the question mark button for details.
 
 ![Import and Analyze](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9740.PNG)
 
-<a name="SQL">
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
 [Data Collection](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Data-Collection)<br>
 [Store and Export Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Store-and-Export)
