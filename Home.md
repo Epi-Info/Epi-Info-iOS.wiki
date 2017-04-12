@@ -1,4 +1,6 @@
-# **Epi Info Companion App for iOS**![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Phone1_1_Tenth.png)
+# **Epi Info Companion App for iOS**
+
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Phone1_1_Tenth.png)
 
 ### Tutorial
 1. [Data Collection](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Data-Collection)
