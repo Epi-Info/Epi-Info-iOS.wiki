@@ -12,5 +12,6 @@ Important: Be sure to right-click on the Survey_Final form when creating the tem
 
 Salmonellosis Check Code may be opened and viewed by clicking the Check Code button in Form Designer:
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCodeButton.png)
+It includes tasks such as conditionally Enabling, Disabling, and Clearing fields, and computing Age when Date of Birth is entered.
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
