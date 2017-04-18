@@ -6,7 +6,7 @@ Epi Info for iOS now supports a subset of the Check Code available in Epi Info f
 * CLEAR
 * ENABLE/DISABLE
 
-For and example of using Check Code in the iOS app, follow the steps in [Part 1 of the Tutorial](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Data-Collection) to load the Salmonellosis form onto your iOS device. (Salmonellosis is one of several sample projects that are packaged with Epi Info for Windows.)
+For an example of using Check Code in the iOS app, follow the steps in [Part 1 of the Tutorial](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Data-Collection) to load the Salmonellosis form onto your iOS device. (Salmonellosis is one of several sample projects that are packaged with Epi Info for Windows.)
 
 Important: Be sure to right-click on the Survey_Final form when creating the template.
 
