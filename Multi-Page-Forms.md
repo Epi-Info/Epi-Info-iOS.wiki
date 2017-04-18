@@ -6,4 +6,10 @@ The number of pages and the active page are indicated by dots at the bottom of t
 
 Advance pages by either swiping from right to left, or double-tapping on the right half of the screen. Return to previous pages by either swiping from left to right, or double-tapping on the left half of the screen.
 
+![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9711.PNG)
+
+![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9712.PNG)
+
+![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9713.PNG)
+
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
