@@ -6,11 +6,11 @@ To collect data using Epi Info for iOS, first create a data collection form usin
 
 Right-click on the name of the form and select "Save Form as Template".
 
-![Save the Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/SaveFormAsTemplate.png)
+![Save the Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/SaveFormAsTemplate2.png)
 
 Give the template file a name, typically the same name as the Form.
 
-![Add Template](https://github.com/zfj4/Epi-Info-iOS/blob/master/SalmonellosisTemplate.png)
+![Add Template](https://github.com/zfj4/Epi-Info-iOS/blob/master/SalmonellosisTemplate2.png)
 
 Open Windows Explorer. Navigate to the Epi Info install directory and then to the Epi Info 7\Templates\Forms directory.
 
