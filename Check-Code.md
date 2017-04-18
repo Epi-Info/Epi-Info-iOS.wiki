@@ -11,5 +11,6 @@ For and example of using Check Code in the iOS app, follow the steps in [Part 1 
 Important: Be sure to right-click on the Survey_Final form when creating the template.
 
 Salmonellosis contains the following Check Code:
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/SalmonellaProject.png)
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
