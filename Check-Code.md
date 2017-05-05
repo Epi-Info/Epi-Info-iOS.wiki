@@ -16,7 +16,6 @@ It includes tasks such as conditionally Assigning field values, computing the Ep
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/EColiFoodHistoryCheckCode1.png)
 
 Try it! Open the Sample_EColiFoodHistory form on an iPhone or iPad and enter some values. Enter a date for Date of Interview:
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS0.PNG)
 
 Then enter a date for DOB and notice that the app computes Age:
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS1.PNG)
