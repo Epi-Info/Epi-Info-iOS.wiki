@@ -15,5 +15,8 @@ It includes tasks such as conditionally Assigning field values, computing the Ep
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/EColiFoodHistoryCheckCode0.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/EColiFoodHistoryCheckCode1.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS0.PNG)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS1.PNG)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS2.PNG)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS3.PNG)
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
