@@ -15,16 +15,16 @@ It includes tasks such as conditionally Assigning field values, computing the Ep
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/EColiFoodHistoryCheckCode0.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/EColiFoodHistoryCheckCode1.png)
 
-Try it! Open the Sample_EColiFoodHistory form on an iPhone or iPad and enter some values. Enter a date for Date of Interview:
+Try it! Open the Sample_EColiFoodHistory form on an iPhone or iPad and enter some values. Enter a date for Date of Interview:<br>
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS0.PNG)
+
+Then enter a date for DOB and notice that the app computes Age:<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS1.PNG)
 
-Then enter a date for DOB and notice that the app computes Age:
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS1.PNG)
-
-Select a few different values for Race and notice that selecting a value causes any previously-selected value to de-select. This is not basic checkbox behavior. This is Check Code:
+Select a few different values for Race and notice that selecting a value causes any previously-selected value to de-select. This is not basic checkbox behavior. This is Check Code:<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS2.PNG)
 
-Enter a date for Symptom Onset Date and notice that the app computes the Onset Week using Check Code's EPIWEEK function:
+Enter a date for Symptom Onset Date and notice that the app computes the Onset Week using Check Code's EPIWEEK function:<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS3.PNG)
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
