@@ -14,6 +14,6 @@ FoodHistory Check Code may be opened and viewed by clicking the Check Code butto
 It includes tasks such as conditionally Assigning field values, computing the Epi Week of a date, and computing Age when Date of Birth is entered:
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/EColiFoodHistoryCheckCode0.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/EColiFoodHistoryCheckCode1.png)
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS0.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/ECFHiOS0.PNG)
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
