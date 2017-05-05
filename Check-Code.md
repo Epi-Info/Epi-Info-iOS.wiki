@@ -11,7 +11,7 @@ For an example of using Check Code in the iOS app, follow the steps in [Part 1 o
 Important: Be sure to right-click on the Survey_Final form when creating the template.
 
 Salmonellosis Check Code may be opened and viewed by clicking the Check Code button in Form Designer:
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCodeButton.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/EColiFoodHistoryInFormDesigner1.png)
 It includes tasks such as conditionally Enabling, Disabling, and Clearing fields, and computing Age when Date of Birth is entered.
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
