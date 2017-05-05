@@ -8,10 +8,10 @@ Epi Info for iOS now supports a subset of the Check Code available in Epi Info f
 
 For an example of using Check Code in the iOS app, see the form called Sample_EColiFoodHistory that is now [included as a sample form](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Sample-Forms). (EColi is one of several sample projects that are packaged with Epi Info for Windows.)
 
-FoodHistory Check Code may be opened and viewed by clicking the Check Code button in Form Designer:
+FoodHistory Check Code may be opened and viewed by clicking the Check Code button in Form Designer (in Epi Info for Windows):<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/EColiFoodHistoryInFormDesigner1.png)
 
-It includes tasks such as conditionally Assigning field values, computing the Epi Week of a date, and computing Age when Date of Birth is entered:
+It includes tasks such as conditionally Assigning field values, computing the Epi Week of a date, and computing Age when Date of Birth is entered:<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/EColiFoodHistoryCheckCode0.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/EColiFoodHistoryCheckCode1.png)
 
