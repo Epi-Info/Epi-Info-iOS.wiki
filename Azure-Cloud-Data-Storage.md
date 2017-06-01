@@ -49,6 +49,8 @@ Click plus (+) to add a database connection.
 
 Configure required settings. Then create a new database.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/14_Configure_Required_Settings.png)
+
+Give it a name. Then configure the required settings.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/15_Create_New_Database.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/16_Create_New_Server.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/17_Change_Price_Tier_to_Free.png)
