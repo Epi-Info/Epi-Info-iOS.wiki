@@ -6,8 +6,11 @@ The Epi Info app will always store the data that it collects in a SQLite table o
 
 The setup for this feature is a lengthy process, especially for the first use. Please use the following example as a guide.
 
-<h5>Example</h5>
+<h4>Example</h4>
 
+In this example, we create a simple form using Epi Info for Windows, send that form to an iPhone, and have it write records to an Azure table.
+
+Create a form and name it "AzureForm".
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/1_Form_Designer.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/2_ID_Properties.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/3_Azure_Portal_Root.png)
