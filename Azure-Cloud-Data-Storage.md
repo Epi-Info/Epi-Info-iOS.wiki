@@ -64,6 +64,8 @@ Select Free and Apply.
 
 Now initialize the App.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/19_Initialize_App.png)
+
+In the App, scroll to and click "Easy tables". Then click plus (+) to add a table.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/20_Scroll_to_Easy_Tables.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/21_Add_a_Table.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/22_Table_Added.png)
