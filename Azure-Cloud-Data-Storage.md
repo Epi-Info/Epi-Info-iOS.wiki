@@ -13,7 +13,7 @@ In this example, we create a simple form using Epi Info for Windows, send that f
 Create a form and name it "AzureDemo".
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/1_Form_Designer.png)
 
-Notice that the AzureDemo form has one field labeled "ID". This is the one name that we cannot use as a column (variable) name if we are to use Azure data storage. Azure reserves this column name. It is okay to label a field "ID", but the Column Name must be something else.
+Notice that the AzureDemo form has one field labeled "ID". This is the one name that we cannot use as a field (variable) name if we are to use Azure data storage. Azure reserves this column name. It is okay to label a field "ID", but the Field Name must be something else.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/2_ID_Properties.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/3_Azure_Portal_Root.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/4_App_Services_Screen.png)
