@@ -6,6 +6,8 @@ The Epi Info app will always store the data that it collects in a SQLite table o
 
 The setup for this feature is a lengthy process, especially for the first use. Please use the following example as a guide.
 
+<h3>Example</h3>
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/1_Form_Designer.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/2_ID_Properties.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/3_Azure_Portal_Root.png)
