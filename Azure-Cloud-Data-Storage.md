@@ -67,6 +67,8 @@ Now initialize the App.
 
 In the App, scroll to and click "Easy tables". Then click plus (+) to add a table.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/20_Scroll_to_Easy_Tables.png)
+
+Important: Give the table the same name as your Epi Info form. Keep the other default settings and click OK.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/21_Add_a_Table.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/22_Table_Added.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/23_Table_Is_Empty.png)
