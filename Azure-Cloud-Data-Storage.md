@@ -30,6 +30,8 @@ Click the Mobile Apps button.
 
 Click the Create button.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/7_Create_Button.png)
+
+Give the App Service a name (CDCEpiInfo in this example) and click the next Create button.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/8_Name_and_Create.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/9_App_Service_Info.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/10_Easy_Tables_Button.png)
