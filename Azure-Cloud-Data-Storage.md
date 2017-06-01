@@ -80,7 +80,11 @@ Click "Edit script".
 Click on the .json file associated with your table and change the value of "softDelete" from true to false. (This will allow the iOS app to delete rows from the Azure table.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/24_Change_SoftDelete.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/25_SoftDelete_False.png)
+
+Final step to configure the App Service (this will not be necessary when adding more tables to this service): In the App Service overview, under Settings, click Application Settings.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/26_App_Service_Application_Settings.png)
+
+In the large pane, scroll to the app settings section. Type MS_SkipVersionCheck in the key field. Type true in the value field. Then click Save at the top of the pane.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/27_Add_a_Setting.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/28_Setting_Added.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/29_App_Service_Details.png)
