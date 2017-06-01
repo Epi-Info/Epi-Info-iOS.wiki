@@ -1,4 +1,8 @@
-**Coming Soon**
+**THIS PAGE IS IN PROGRESS**
+
+**Using the Epi Info iOS App with an Azure Cloud Data Table**
+The Epi Info app will always store the data that it collects in a SQLite table on the iPhone or iPad. With some additional steps, the app will also send data records to an Azure cloud table. Form there, the records may be read and analyzed by other Epi Info products.
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/1_Form_Designer.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/2_ID_Properties.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/3_Azure_Portal_Root.png)
