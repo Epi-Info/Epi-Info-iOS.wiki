@@ -38,8 +38,10 @@ The App Services is created. Notice the value of URL (circled). You will need th
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/9_App_Service_Info.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/10_Easy_Tables_Button.png)
 
-Follow the directions to create Easy Tables/Easy API.
+Follow the directions to create Easy Tables/Easy APIs.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/11_Need_to_Configure.png)
+
+Again, click where it says "Click Here".
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/12_Connect_a_Database.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/13_Add_Data_Connection.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/14_Configure_Required_Settings.png)
