@@ -33,6 +33,8 @@ Click the Create button.
 
 Give the App Service a name (CDCEpiInfo in this example). Create a new resource group with the same name, and be sure that "Pin to dashboard" is checked. Click the next Create button.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/8_Name_and_Create.png)
+
+The App Services is created. Notice the value of URL (circled). You will need this value when loading the form to the iOS device. Now scroll the middle pane and click the Easy Tables button.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/9_App_Service_Info.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/10_Easy_Tables_Button.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/11_Need_to_Configure.png)
