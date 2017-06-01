@@ -1,2 +1,10 @@
 **Coming Soon**
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/1_Form_Designer.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/2_ID_Properties.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/3_Azure_Portal_Root.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/4_App_Services_Screen.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/5_Create_Button.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/6_Mobile_App_Button.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/7_Create_Button.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/8_Name_And_Create.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/9_App_Service_Info.png)
