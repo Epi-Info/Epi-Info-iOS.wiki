@@ -27,8 +27,10 @@ In the large pane, scroll to the Mobile Apps section.
 
 Click the Mobile Apps button.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/6_Mobile_App_Button.png)
+
+Click the Create button.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/7_Create_Button.png)
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/8_Name_And_Create.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/8_Name_and_Create.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/9_App_Service_Info.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/10_Easy_Tables_Button.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/11_Need_to_Configure.png)
