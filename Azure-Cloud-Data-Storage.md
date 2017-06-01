@@ -76,6 +76,8 @@ Click your newly-created table.
 
 Click "Edit script".
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/23_Table_Is_Empty.png)
+
+Click on the .json file associated with your table and change the value of "softDelete" from true to false. (This will allow the iOS app to delete rows from the Azure table.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/24_Change_SoftDelete.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/25_SoftDelete_False.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/26_App_Service_Application_Settings.png)
