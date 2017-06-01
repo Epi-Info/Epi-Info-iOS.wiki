@@ -28,7 +28,7 @@
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/27_Add_a_Setting.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/28_Setting_Added.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/29_App_Service_Details.png)
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/30_ID_Properties.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/30_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/31_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/32_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/33_Phone.png)
