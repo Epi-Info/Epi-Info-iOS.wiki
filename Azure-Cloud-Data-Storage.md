@@ -21,7 +21,11 @@ Log in to the Microsoft Azure portal. (I already have several services but will 
 
 In App Services, click the plus (+) button.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/4_App_Services_Screen.png)
+
+In the large pane, scroll to the Mobile Apps section.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/5_Create_Button.png)
+
+Click the Mobile Apps button.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/6_Mobile_App_Button.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/7_Create_Button.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/8_Name_And_Create.png)
