@@ -43,6 +43,8 @@ Follow the directions to create Easy Tables/Easy APIs.
 
 Again, click where it says "Click Here".
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/12_Connect_a_Database.png)
+
+Click plus (+) to add a database connection.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/13_Add_Data_Connection.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/14_Configure_Required_Settings.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/15_Create_New_Database.png)
