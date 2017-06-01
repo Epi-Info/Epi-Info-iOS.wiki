@@ -58,7 +58,11 @@ Create a new server with a name, login, and password.
 
 We recommend changing to the Free price tier.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/17_Change_Price_Tier_to_Free.png)
+
+Select Free and Apply.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/18_Select_Free.png)
+
+Now initialize the App.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/19_Initialize_App.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/20_Scroll_to_Easy_Tables.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/21_Add_a_Table.png)
