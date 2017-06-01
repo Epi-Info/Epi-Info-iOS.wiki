@@ -52,7 +52,11 @@ Configure required settings. Then create a new database.
 
 Give it a name. Then configure the required settings.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/15_Create_New_Database.png)
+
+Create a new server with a name, login, and password.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/16_Create_New_Server.png)
+
+We recommend changing to the Free price tier.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/17_Change_Price_Tier_to_Free.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/18_Select_Free.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/19_Initialize_App.png)
