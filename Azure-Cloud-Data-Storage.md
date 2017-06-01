@@ -16,8 +16,10 @@ Create a form and name it "AzureDemo".
 Notice that the AzureDemo form has one field labeled "ID". This is the one name that we cannot use as a field (variable) name if we are to use Azure data storage. Azure reserves this column name. It is okay to label a field "ID", but the Field Name must be something else.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/2_ID_Properties.png)
 
-Log in to the Microsoft Azure portal. (I already have several services but will start from the beginning for this example.)
+Log in to the Microsoft Azure portal. (I already have several services but will start from the beginning for this example.) Click "App Services".
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/3_Azure_Portal_Root.png)
+
+In App Services, click the plus (+) button.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/4_App_Services_Screen.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/5_Create_Button.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/6_Mobile_App_Button.png)
