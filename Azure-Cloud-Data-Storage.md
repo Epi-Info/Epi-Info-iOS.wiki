@@ -99,10 +99,16 @@ Begin the process (detailed [here](https://github.com/Epi-Info/Epi-Info-iOS/wiki
 Touch the "MS Azure" button.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/31_Phone.png)
 
-This is where we enter that URL value, with one difference. The URL value begins with "http://". We need to type "**https**://" instead. Writes to Azure tables will not work with http.
+This is where we enter that URL value, with one difference. The URL value begins with "http://". We need to type "**https**://" instead. Writes to Azure tables will not work with http.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/32_Phone.png)
+
+Touch the X to save the URL value and return to the previous screen.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/33_Phone.png)
+
+Touch the Save button to complete the process of storing the form on the device.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/34_Phone.png)
+
+The AzureDemo form can now be selected for data entry.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/35_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/36_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/37_Phone.png)
