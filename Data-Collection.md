@@ -30,13 +30,13 @@ Touch, hold, and release the attachment and you will see the option to open the 
 
 Open the file with Epi Info. The Epi Info app will start and display a screen showing the layout of the form on the device. Scroll to the bottom of the screen and touch "Save". (No data may be entered or saved from this screen. Only the form itself is saved to the device.)
 
-![Form Preview](https://github.com/zfj4/Epi-Info-iOS/blob/master/TopOfFormToImport2.png)
+![Form Preview](https://github.com/zfj4/Epi-Info-iOS/blob/master/TopOfFormToImport3.png)
 
 If there is a cloud data source for this form, then the cloud credentials may be entered on the next screen. Otherwise, simply touch "Save" again. If there is no cloud data source, then all data will be stored on the iPhone or iPad only and may then be exported to a PC for aggregation and analysis.
 
 (Note: If this is a Child Form, place an underscore (_) at the beginning of the form's name. This prevents its being displayed on the list of Main Forms. See [Parent/Child Forms](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Parent-and-Child-Forms).)
 
-![Name the Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/NameTheForm2.png)
+![Name the Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/NameTheForm3.png)
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
 [Store and Export Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Store-and-Export)<br>
