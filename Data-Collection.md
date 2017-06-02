@@ -32,7 +32,7 @@ Open the file with Epi Info. The Epi Info app will start and display a screen sh
 
 ![Form Preview](https://github.com/zfj4/Epi-Info-iOS/blob/master/TopOfFormToImport3.png)
 
-If there is a cloud data source for this form, then the cloud credentials may be entered on the next screen. Otherwise, simply touch "Save" again. If there is no cloud data source, then all data will be stored on the iPhone or iPad only and may then be exported to a PC for aggregation and analysis.
+If there is a cloud data source (see [Azure Cloud Data Storage](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Azure-Cloud-Data-Storage)) for this form, then the cloud credentials may be entered on the next screen. Otherwise, simply touch "Save" again. If there is no cloud data source, then all data will be stored on the iPhone or iPad only and may then be exported to a PC for aggregation and analysis.
 
 (Note: If this is a Child Form, place an underscore (_) at the beginning of the form's name. This prevents its being displayed on the list of Main Forms. See [Parent/Child Forms](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Parent-and-Child-Forms).)
 
