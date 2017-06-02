@@ -95,7 +95,11 @@ Now return to the overview of the App Service and notice the value of URL.<br>
 
 Begin the process (detailed [here](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Data-Collection)) to save the form to the iOS device.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/30_Phone.png)
+
+Touch the "MS Azure" button.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/31_Phone.png)
+
+This is where we enter that URL value, with one difference. The URL value begins with "http://". We need to type "**https**://" instead. Writes to Azure tables will not work with http.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/32_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/33_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/34_Phone.png)
