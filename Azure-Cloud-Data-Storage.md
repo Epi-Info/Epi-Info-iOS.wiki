@@ -93,7 +93,7 @@ The setting has been saved.
 Now return to the overview of the App Service and notice the value of URL.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/29_App_Service_Details.png)
 
-Begin the process (detailed here) to save the form to the iOS device.
+Begin the process (detailed [here](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)) to save the form to the iOS device.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/30_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/31_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/32_Phone.png)
@@ -110,3 +110,5 @@ Begin the process (detailed here) to save the form to the iOS device.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/43_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/44_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/45_Batch_Record_Added.png)
+
+[Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
