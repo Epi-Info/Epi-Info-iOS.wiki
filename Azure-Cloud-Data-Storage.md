@@ -119,12 +119,28 @@ Notification that a row was added to the SQLite table on the device.<br>
 
 Notification that a write to the Azure table was attempted. The Activity Log will tell us if this was successful. The Error Log will tell us if it was not.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/38_Phone.png)
+
+To view the logs, return to the Main Menu and touch the button in the top-left that looks like three lines.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/39_Phone.png)
+
+The Activity Log shows two events: a row added to the local database table, and an item inserted into the Azure table.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/40_Phone.png)
+
+We can check our Azure table and see that it now has one record.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/41_Record_Added.png)
+
+If we have records on the iOS device that are not in the Azure table (this could have happened if we submitted records without internet connectivity), we can upload/update them all at once by going to the upload data screen and touching "Upload Data to Cloud".<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/42_Phone.png)
+
+Again, the logs will tell us if this was successful.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/43_Phone.png)
+
+The Activity Log now tells us that one item was found and then updated, and that one item was inserted.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/44_Phone.png)
+
+Now there are two records in the Azure table.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/45_Batch_Record_Added.png)
+
+Now that I have an App Service configured, I can add more tables to it by clicking the App Service's Easy Tables button. Remember to change the value of softDelete in the .json file for each new table.<br><br>
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
