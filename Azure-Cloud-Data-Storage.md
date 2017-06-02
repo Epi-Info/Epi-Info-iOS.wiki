@@ -86,8 +86,14 @@ Final step to configure the App Service (this will not be necessary when adding 
 
 In the large pane, scroll to the app settings section. Type MS_SkipVersionCheck in the key field. Type true in the value field. Then click Save at the top of the pane.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/27_Add_a_Setting.png)
+
+The setting has been saved.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/28_Setting_Added.png)
+
+Now return to the overview of the App Service and notice the value of URL.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/29_App_Service_Details.png)
+
+Begin the process (detailed here) to save the form to the iOS device.
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/30_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/31_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/32_Phone.png)
