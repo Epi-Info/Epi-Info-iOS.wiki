@@ -110,8 +110,14 @@ Touch the Save button to complete the process of storing the form on the device.
 
 The AzureDemo form can now be selected for data entry.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/35_Phone.png)
+
+Populate the fields and touch Submit.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/36_Phone.png)
+
+Notification that a row was added to the SQLite table on the device.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/37_Phone.png)
+
+Notification that a write to the Azure table was attempted. The Activity Log will tell us if this was successful. The Error Log will tell us if it was not.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/38_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/39_Phone.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/40_Phone.png)
