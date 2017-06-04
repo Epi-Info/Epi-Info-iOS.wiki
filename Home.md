@@ -6,9 +6,8 @@
 3. [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
 
 ### Notable Recent Changes
-* [Check Code](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Check-Code)
+* [Azure Cloud Data Storage](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Azure-Cloud-Data-Storage)* [Check Code](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Check-Code)
 * [Multi-Page Forms](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Multi-Page-Forms)
 * [Parent/Child Forms](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Parent-and-Child-Forms)
 * [New Functionality in Options Fields](https://github.com/Epi-Info/Epi-Info-iOS/wiki/%22Options%22-Data-Entry-Control-Functionality-Change)
 * [Sample Forms and Datasets](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Sample-Forms)
-* [Azure Cloud Data Storage](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Azure-Cloud-Data-Storage)
