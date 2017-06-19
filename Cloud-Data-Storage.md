@@ -84,7 +84,7 @@ Click on the .js file associated with your table and replace all of its text wit
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/AzureDemoModifiedJS.png)
 
 Change the text saying "CHANGE ME" to a security key value that users will enter when saving the form to iOS devices.<br>
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/AzureDemoKeyChangedJS.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/AzurDemoKeyChangedJS.png)
 
 Now return to the overview of the App Service and notice the value of URL.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/29_App_Service_Details.png)
