@@ -31,3 +31,5 @@ Touch a month to switch back to month mode.<br>
 
 Touch a day to select a date and populate the field.
 ![Date Picker](https://github.com/zfj4/Epi-Info-iOS/blob/master/Calendar/FullSizeRender.jpg)
+
+[Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
