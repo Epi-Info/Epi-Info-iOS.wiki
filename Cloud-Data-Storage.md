@@ -80,8 +80,11 @@ Click on the .json file associated with your table and change the value of "soft
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/25_SoftDelete_False.png)
 
 Click on the .js file associated with your table and replace all of its text with the text in the sample js file found here: [https://github.com/zfj4/Epi-Info-iOS/blob/master/easy_tables.js](https://github.com/zfj4/Epi-Info-iOS/blob/master/easy_tables.js.txt).<br>
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/AzureDemoJS.png)
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/AzureDemoModifiedJS.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/AzureDemoJS.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/AzureDemoModifiedJS.png)
+
+Change the text saying "CHANGE ME" to a security key value that users will enter when saving the form to iOS devices.<br>
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/AzureDemoKeyChangedJS.png)
 
 Now return to the overview of the App Service and notice the value of URL.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/29_App_Service_Details.png)
@@ -92,11 +95,8 @@ Begin the process (detailed [here](https://github.com/Epi-Info/Epi-Info-iOS/wiki
 Touch the "MS Azure" button.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/31_Phone.png)
 
-This is where we enter that URL value, with one difference. The URL value begins with "http://". We need to type "**https**://" instead. Writes to Azure tables will not work with http.<br>
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/32_Phone.png)
-
-Touch the X to save the URL value and return to the previous screen.<br>
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/33_Phone.png)
+This is where we enter the first part of that URL value and the key value that we specified in the .js file. Touch the X to save the URL value and return to the previous screen.<br>
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/SaveCredentials.png)
 
 Touch the Save button to complete the process of storing the form on the device.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/34_Phone.png)
