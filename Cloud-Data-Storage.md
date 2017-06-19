@@ -79,14 +79,7 @@ Click on the .json file associated with your table and change the value of "soft
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/24_Change_SoftDelete.png)
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/25_SoftDelete_False.png)
 
-Final step to configure the App Service (this will not be necessary when adding more tables to this service): In the App Service overview, under Settings, click Application Settings.<br>
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/26_App_Service_Application_Settings.png)
-
-In the large pane, scroll to the app settings section. Type MS_SkipVersionCheck in the key field. Type true in the value field. Then click Save at the top of the pane.<br>
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/27_Add_a_Setting.png)
-
-The setting has been saved.<br>
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/28_Setting_Added.png)
+Click on the .js file associated with your table and replace all of its text with the text in the sample js file found here: [https://github.com/zfj4/Epi-Info-iOS/blob/master/easy_tables.js](https://github.com/zfj4/Epi-Info-iOS/blob/master/easy_tables.js.txt).<br>
 
 Now return to the overview of the App Service and notice the value of URL.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/29_App_Service_Details.png)
