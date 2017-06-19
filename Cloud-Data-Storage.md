@@ -96,7 +96,7 @@ Touch the "MS Azure" button.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/31_Phone.png)
 
 This is where we enter the first part of that URL value and the key value that we specified in the .js file. Touch the X to save the URL value and return to the previous screen.<br>
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/SaveCredentials.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/SaveCredentials.png)
 
 Touch the Save button to complete the process of storing the form on the device.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/34_Phone.png)
