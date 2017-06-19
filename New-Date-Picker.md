@@ -18,10 +18,16 @@ Use the < and > arrows to page backward or forward one year at a time.<br>
 
 Touch the number of the year being displayed to switch to decade display mode.<br>
 ![Date Picker](https://github.com/zfj4/Epi-Info-iOS/blob/master/Calendar/IMG_0204.PNG)
-![Date Picker](https://github.com/zfj4/Epi-Info-iOS/blob/master/Calendar/IMG_0205.PNG)
 
 Use the < and > arrows to page backward or forward one decade at a time.<br>
+![Date Picker](https://github.com/zfj4/Epi-Info-iOS/blob/master/Calendar/IMG_0205.PNG)
 ![Date Picker](https://github.com/zfj4/Epi-Info-iOS/blob/master/Calendar/IMG_0206.PNG)
+
+Touch a year to switch back to year mode.<br>
 ![Date Picker](https://github.com/zfj4/Epi-Info-iOS/blob/master/Calendar/IMG_0207.PNG)
+
+Touch a month to switch back to month mode.<br>
 ![Date Picker](https://github.com/zfj4/Epi-Info-iOS/blob/master/Calendar/IMG_0208.PNG)
+
+Touch a day to select a date and populate the field.
 ![Date Picker](https://github.com/zfj4/Epi-Info-iOS/blob/master/Calendar/FullSizeRender.jpg)
