@@ -81,7 +81,7 @@ Click on the .json file associated with your table and change the value of "soft
 
 Click on the .js file associated with your table and replace all of its text with the text in the sample js file found here: [https://github.com/zfj4/Epi-Info-iOS/blob/master/easy_tables.js](https://github.com/zfj4/Epi-Info-iOS/blob/master/easy_tables.js.txt).<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/AzureDemoJS.png)
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/AzureDemoJS.png)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/AzureDemoModifiedJS.png)
 
 Now return to the overview of the App Service and notice the value of URL.<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Azure/29_App_Service_Details.png)
