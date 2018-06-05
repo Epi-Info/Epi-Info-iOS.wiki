@@ -12,15 +12,11 @@ Give the template file a name, typically the same name as the Form.
 
 ![Add Template](https://github.com/zfj4/Epi-Info-iOS/blob/master/SalmonellosisTemplate2.png)
 
-Open Windows Explorer. Navigate to the Epi Info install directory and then to the Epi Info 7\Templates\Forms directory.
+Optional: Open Windows Explorer. Navigate to the Epi Info install directory and then to the Epi Info 7\Templates\Forms directory. Notice the just-created XML file.
 
 ![XML Template](https://github.com/zfj4/Epi-Info-iOS/blob/master/SalmonellosisXML.png)
 
-Make a copy of the XML template file just created. Change the extension of the file from xml to epiform.
-
-![Epiform Template](https://github.com/zfj4/Epi-Info-iOS/blob/master/SalmonellosisEpiform.png)
-
-Now send the .epiform file to an email address that can be retrieved from the iOS device. Open the message in the device's native email app.
+Now send the .xml file to an email address that can be retrieved from the iOS device. Open the message in the device's native email app.
 
 ![Email](https://github.com/zfj4/Epi-Info-iOS/blob/master/Email.png)
 
