@@ -18,11 +18,15 @@ Optional: Open Windows Explorer. Navigate to the Epi Info install directory and 
 
 Now send the .xml file to an email address that can be retrieved from the iOS device. Open the message in the device's native email app.
 
-![Email](https://github.com/zfj4/Epi-Info-iOS/blob/master/Email.png)
+![Email](https://github.com/zfj4/Epi-Info-iOS/blob/master/Email2.png)
 
-Touch, hold, and release the attachment and you will see the option to open the file with Epi Info.
+Touch the attachment to open and view the XML template.
 
-![Select Attachment](https://github.com/zfj4/Epi-Info-iOS/blob/master/SelectAttachment.png)
+![Select Attachment](https://github.com/zfj4/Epi-Info-iOS/blob/master/SeeXML.png)
+
+Touch the upload icon in the upper right corner to see app options for using the file.
+
+![Select Attachment](https://github.com/zfj4/Epi-Info-iOS/blob/master/SelectAttachment2.png)
 
 Open the file with Epi Info. The Epi Info app will start and display a screen showing the layout of the form on the device. Scroll to the bottom of the screen and touch "Save". (No data may be entered or saved from this screen. Only the form itself is saved to the device.)
 
