@@ -33,3 +33,5 @@ Up to four choices are visible at a time, and the list is scrollable:<br>
 
 Options field with a selection:<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Options_Selected_New.PNG)
+
+[Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
