@@ -15,10 +15,21 @@ Initially, the control is a blank button:<br>
 When the button is touched, the selection choices appear:<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/LegalValues_Expanded_New.PNG)
 
-Up to four choices are shown at a time, and the list is scrollable:<br>
+Up to four choices are visible at a time, and the list is scrollable:<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/LegalValues_Expanded_Scrolled_New.PNG)
 
 When a value is selected, the list is closed and the value appears on the button:<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/LegalValues_Selected_New.PNG)
 
 <h4>Options</h4>
+
+The Options control also previously used the iOS UI Picker view:<br>
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Options_Old.PNG)
+
+It now uses a custom-designed system that resembles single-select radio buttons:<br>
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Options_Old.PNG)
+
+Up to four choices are visible at a time, and the list is scrollable:<br>
+
+Options field with a selection:<br>
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Options_Selected_New.PNG)
