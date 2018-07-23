@@ -27,7 +27,7 @@ The Options control also previously used the iOS UI Picker view:<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Options_Old.PNG)
 
 It now uses a custom-designed system that resembles single-select radio buttons:<br>
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Options_Old.PNG)
+![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Options_New.PNG)
 
 Up to four choices are visible at a time, and the list is scrollable:<br>
 
