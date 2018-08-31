@@ -6,7 +6,7 @@
 3. [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
 
 ### Notable Recent Changes
-* [Legal Values, YesNo, and Options](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Legal-Values-and-Options-Controls)
+* [Legal Values and Options](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Legal-Values-and-Options-Controls)
 * [Cloud Data Storage](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Cloud-Data-Storage)
 * [New Date Picker](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Date-Picker)
 * [Check Code](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Check-Code)
