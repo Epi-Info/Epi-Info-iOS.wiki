@@ -2,19 +2,20 @@
 
 To collect data using a form that has been saved to the iOS device, first select the form name from the list and touch "Open".
 
-![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9710.PNG)
+![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_1700.PNG)<br>
+![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_1701.PNG)
 
 After entering the data for a record, touch "Submit" at the bottom of the screen.
 
-![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9711.PNG)
+![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_1702.PNG)
 
-![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9712.PNG)
+![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_1703.PNG)
 
-![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9713.PNG)
+![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_1704.PNG)
 
 Confirm submission of the record.
 
-![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9714.PNG)
+![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_1705.PNG)
 
 Touch "OK" to acknowledge record submission.
 
