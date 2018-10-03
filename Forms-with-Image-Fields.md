@@ -12,8 +12,18 @@ To package the data, including images, use the same steps described in XXXXXXXXX
 
 ![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_1.PNG)
 
+Epi Info for Windows stores images as bitmaps in a database table. The import process looks for image files in a subdirectory of the sync file's location that contains "EpiInfo". So we recommend creating a folder called "EpiInfo" in the directory where Epi Info 7 is saved.<br>
 
 ![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_2.PNG)
+
+And saving the sync file and all image files together in a sub-folder of this EpiInfo folder.<br>
+
 ![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_3.PNG)
+
+Follow the import process using the sync file in this folder.<br>
+
 ![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_4.PNG)
+
+The record, including the image, has been successfully imported.<br>
+
 ![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_5.PNG)
