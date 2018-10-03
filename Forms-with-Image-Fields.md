@@ -8,7 +8,7 @@ Capture an image and touch "Use Photo" to save an image file that is associated 
 
 ![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_0.PNG)
 
-To package the data, including images, use the same steps described in XXXXXXXXX. Notice that in addition to the sync file, the email also has image files attached.<br>
+To package the data, including images, use the same steps described in [Store and Export Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Store-and-Export). Notice that in addition to the sync file, the email also has image files attached.<br>
 
 ![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_1.PNG)
 
