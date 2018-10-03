@@ -1,0 +1,6 @@
+![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_0.PNG)
+![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_1.PNG)
+![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_2.PNG)
+![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_3.PNG)
+![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_4.PNG)
+![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_5.PNG)
