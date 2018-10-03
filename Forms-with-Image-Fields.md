@@ -27,3 +27,5 @@ Follow the import process using the sync file in this folder.<br>
 The record, including the image, has been successfully imported.<br>
 
 ![Image Fields](https://github.com/zfj4/Epi-Info-iOS/blob/master/Image_Field_5.PNG)
+
+[Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
