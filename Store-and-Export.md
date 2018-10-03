@@ -59,6 +59,10 @@ The dataset may be emailed to an address that can be read from a PC running desk
 
 ![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9725.PNG)
 
+This opens the Import tool and allows the selection of the sync (.epi7) file and entry of the password. By default, the "Update and append" option is selected. Epi Info assigns each record a 32-character Global Unique Identifier (GUID). Epi Info for Windows uses this GUID to determine whether each record in the sync file is already in the destination database. Records that are already in the data base are updated with any changes contained in the sync file. New records are added. The user may also select "Update records only", or "Append records only".
+
+![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/Windows_Import_From_Mobile_Device.png)
+
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
 [Data Collection](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Data-Collection)<br>
 [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
