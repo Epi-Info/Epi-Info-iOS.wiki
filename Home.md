@@ -7,6 +7,7 @@
 
 ### Notable Recent Changes
 * [Legal Values, Yes/No, and Options](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Legal-Values,-YesNo,-and-Options-Controls)
+* [Image Fields](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Legal-Values,-YesNo,-and-Options-Controls)
 * [Cloud Data Storage](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Cloud-Data-Storage)
 * [New Date Picker](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Date-Picker)
 * [Check Code](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Check-Code)
