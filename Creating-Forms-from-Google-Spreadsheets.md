@@ -65,8 +65,17 @@ It will take a few seconds to create the form. During this time, the text area w
 When the process completes, the text area will display a message indicating whether the form creation was successful.
 
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_5.PNG)<br>
+
+The form is now available for selection on the Enter Data menu screen.
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_6.PNG)<br>
+
+When a form is created with this method, it will be re-created from the Google Spreadsheet each time it is opened. This allows any changes to be included when the form is displayed.
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_7.PNG)<br>
+
+The form is displayed:
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_8.PNG)<br>
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
