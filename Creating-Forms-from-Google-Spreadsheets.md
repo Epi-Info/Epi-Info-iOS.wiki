@@ -10,6 +10,9 @@ The Enter Data menu screen now features a "Create form from Google sheet" button
 Touching this button opens the below screen. Paste the full link to the publicly-shared and published Google Spreadsheet into the text area and touch the Make Form button.
 
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_2.PNG)<br>
+
+A sample Google Spreadsheet can be found [here](https://docs.google.com/spreadsheets/d/1cpmxQDFAMGO5zNTj15iaN8VN8H0SiluffEyqqLmanQg/edit?usp=sharing).
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_1.png)<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_2.png)<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_3.png)<br>
