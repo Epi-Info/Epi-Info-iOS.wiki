@@ -3,7 +3,12 @@
 
 The Epi Info iOS app now offers the user the ability to create data collection forms, with a growing subset of features, from Google Spreadsheets. With a properly structured Google Spreadsheet file, described below, a user may now create a single-page data collection form without using Epi Info for Windows.
 
+The Enter Data menu screen now features a "Create form from Google sheet button.
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_1.PNG)<br>
+
+Touching this button opens the below screen.
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_2.PNG)<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_1.png)<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_2.png)<br>
@@ -21,3 +26,5 @@ https://docs.google.com/spreadsheets/d/1cpmxQDFAMGO5zNTj15iaN8VN8H0SiluffEyqqLma
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_6.PNG)<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_7.PNG)<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_8.PNG)<br>
+
+[Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
