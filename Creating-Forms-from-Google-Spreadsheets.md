@@ -28,16 +28,42 @@ Here is an image of this sample spreadsheet's Sheet1.
 Sheet1 indicates that the names and prompts for the Checkboxes in the eaten_foods group are listed on Sheet2:
 
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_2.png)<br>
+
+The values for sex are listed on Sheet3; and the values for hospitalized are listed on Sheet4.
+
+Use this template as a guide for creating a Google Spreadsheet containing the information about the form you wish to create. Then change the Spreadsheet's share setting to Public, and publish the form.
+
+To change the Spreadsheet's share setting, click the blue button at the top-right of the page. Then click "On - public on the web"
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_3.png)<br>
+
+Then click "Save". The next screen will display the link to be pasted into the text area on the Epi Info iOS app. In this example, the link is
+https://docs.google.com/spreadsheets/d/1cpmxQDFAMGO5zNTj15iaN8VN8H0SiluffEyqqLmanQg/edit?usp=sharing
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_4.png)<br>
 
-https://docs.google.com/spreadsheets/d/1cpmxQDFAMGO5zNTj15iaN8VN8H0SiluffEyqqLmanQg/edit?usp=sharing
-<br><br>
+Now the Spreadsheet is Public. It must also be Published. Click File -> Publish to the web...
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_5.png)<br>
+
+Then click "Publish".
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_6.png)<br>
+
+This will display a window with another link. This is *NOT* the link to be pasted into the app. Ignore it and click the X to close this window.
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_7.png)<br>
+
+Now email or text the correct link to your iOS device, if necessary, and paste it into the text area and click Make Form.
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_3.PNG)<br>
+
+It will take a few seconds to create the form. During this time, the text area will say "Processing...".
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_4.PNG)<br>
+
+When the process completes, the text area will display a message indicating whether the form creation was successful.
+
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_5.PNG)<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_6.PNG)<br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_iPhone_Image_7.PNG)<br>
