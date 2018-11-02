@@ -29,7 +29,7 @@ Sheet1 indicates that the names and prompts for the Checkboxes in the eaten_food
 
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Google_Sheet_Method_Spreadsheet_2.png)<br>
 
-The values for sex are listed on Sheet3; and the values for hospitalized are listed on Sheet4.
+The values for sex are listed on Sheet3; and the values for hospitalized are listed on Sheet4. *Notice that for all values lists, the actual values begin on Row 2. The routine that reads the Google Spreadsheet expects Row 1 to be column headers.*
 
 Use this template as a guide for creating a Google Spreadsheet containing the information about the form you wish to create. Then change the Spreadsheet's share setting to Public, and publish the form.
 
