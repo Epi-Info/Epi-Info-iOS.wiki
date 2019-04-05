@@ -2,4 +2,54 @@
 
 The Epi Info iOS app will soon offer the user the ability to create data collection forms with a Form Designer.
 
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2291.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2292.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2293.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2294.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2295.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2296.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2297.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2298.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2299.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2300.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2301.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2302.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2303.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2304.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2305.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2306.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2307.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2308.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2309.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2310.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2311.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2312.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2313.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2314.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2315.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2316.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2317.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2318.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2319.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2320.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2321.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2322.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2323.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2324.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2325.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2326.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2327.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2328.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2329.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2330.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2331.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2332.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2333.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2334.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2335.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2336.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2337.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2338.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2339.PNG)<br>
+
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
