@@ -51,5 +51,6 @@ The Epi Info iOS app will soon offer the user the ability to create data collect
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2337.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2338.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2339.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2311.PNG)<br>
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
