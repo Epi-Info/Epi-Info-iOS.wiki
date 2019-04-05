@@ -12,7 +12,7 @@
 * [Legal Values, Yes/No, and Options](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Legal-Values,-YesNo,-and-Options-Controls)
 * [Image Fields](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Forms-with-Image-Fields)
 * [Cloud Data Storage](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Cloud-Data-Storage)
-* [New Date Picker](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Date-Picker)
+* [Date Picker](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Date-Picker)
 * [Check Code](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Check-Code)
 * [Multi-Page Forms](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Multi-Page-Forms)
 * [Parent/Child Forms](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Parent-and-Child-Forms)
