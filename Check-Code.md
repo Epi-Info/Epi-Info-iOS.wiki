@@ -1,6 +1,6 @@
 ## Using Check Code in Epi Info for iOS
 
-Epi Info for iOS now supports a subset of the Check Code available in Epi Info for Windows. Supported features include:
+Epi Info for iOS supports a subset of the Check Code available in Epi Info for Windows. Supported features include:
 * IF-THEN-ELSE
 * ASSIGN
 * CLEAR
