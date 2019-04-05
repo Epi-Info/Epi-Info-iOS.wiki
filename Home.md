@@ -7,6 +7,8 @@
 
 ### Notable Recent Changes
 * [Creating a Form from a Google Spreadsheet](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Creating-Forms-from-Google-Spreadsheets)
+
+### Other Features
 * [Legal Values, Yes/No, and Options](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Legal-Values,-YesNo,-and-Options-Controls)
 * [Image Fields](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Forms-with-Image-Fields)
 * [Cloud Data Storage](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Cloud-Data-Storage)
