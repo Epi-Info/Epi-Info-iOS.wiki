@@ -2,9 +2,20 @@
 
 The Epi Info iOS app will soon offer the user the ability to create data collection forms with a Form Designer.
 
+To use this feature, navigate to the Enter Data screen and tap "Create Form with Form Designer".
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2291.PNG)<br>
+
+The Form Designer view opens:
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2292.PNG)<br>
+
+Tap anywhere on the white canvas space. Initially, just two options are available. Tap "New Form".
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2293.PNG)<br>
+
+Give the form a name and tap Save.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2294.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2295.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2296.PNG)<br>
