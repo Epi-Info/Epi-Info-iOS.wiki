@@ -90,10 +90,25 @@ Values are "Female" and "Male". Touch "Done" on the keyboard.
 Touch "Done" on the list screen and then touch "Save".
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2315.PNG)<br>
+
+A representation of the Legal Values field is shown on the Form Designer canvas. Now press the "Close" button.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2316.PNG)<br>
+
+Find the new form, Sample, on the list of forms and touch "Open".
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2317.PNG)<br>
+
+The Sample form is ready for data entry.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2318.PNG)<br>
+
+To modify the form, close it and return to the Data Entry screen. Double-touch the "Modify" button.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2319.PNG)<br>
+
+Then touch "Edit Sample Form".
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2320.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2321.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2322.PNG)<br>
