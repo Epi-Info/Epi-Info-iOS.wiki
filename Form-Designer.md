@@ -66,13 +66,29 @@ A representation of the Date Field is shown on the Form Designer canvas.
 
 Add a Yes/No field for whether the subject was sick. The Prompt will be "Sick?", and the Field Name will be "Sick" with the question mark automatically removed.
 
-![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2308.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2309.PNG)<br>
+
+A representation of the Yes/No field is shown on the Form Designer canvas.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2310.PNG)<br>
+
+Scroll the list of Controls to add a Legal Values (drop-down) field.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2311.PNG)<br>
+
+Again, the field needs a Prompt and a Field Name. For this Control, both are "Sex". Now tap the Values button to add values to the drop-down.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2312.PNG)<br>
+
+As soon as typing begins for the first value, a space for the second value will appear.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2313.PNG)<br>
+
+Values are "Female" and "Male". Touch "Done" on the keyboard.
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2314.PNG)<br>
+
+Touch "Done" on the list screen and then touch "Save".
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2315.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2316.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2317.PNG)<br>
