@@ -50,10 +50,22 @@ Touch white space again and select Text. The prompt for this Text Field will be 
 Change the name of the field to NameOfSubject and save the field.
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2303.PNG)<br>
+
+A representation of the Text Field is shown on the Form Designer canvas.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2304.PNG)<br>
+
+Touch white space again and add a Date field. Again, the field needs Prompt Text and a Field Name.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2305.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2306.PNG)<br>
+
+A representation of the Date Field is shown on the Form Designer canvas.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2307.PNG)<br>
+
+Add a Yes/No field for whether the subject was sick. The Prompt will be "Sick?", and the Field Name will be "Sick" with the question mark automatically removed.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2308.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2309.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2310.PNG)<br>
