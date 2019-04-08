@@ -38,8 +38,17 @@ The Move Up, Move Down, and Delete features will be available after saving and r
 A representation of the Label is now shown on the Form Designer canvas.
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2300.PNG)<br>
+
+Touch white space again and select Text. The prompt for this Text Field will be "Name".
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2301.PNG)<br>
+
+"Name" is a reserved word and cannot be used for a field/variable name. So that text is shown in red and the Save button is not active until this issue is resolved.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2302.PNG)<br>
+
+Change the name of the field to NameOfSubject and save the field.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2303.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2304.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2305.PNG)<br>
