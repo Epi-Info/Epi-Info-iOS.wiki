@@ -18,7 +18,12 @@ Give the form a name and tap Save.
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2294.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2295.PNG)<br>
+
+The name is placed in the view header.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2296.PNG)<br>
+
+Tap the canvas again. Now there are options to add labels or controls to the form. First, select Label/Title.
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2297.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2298.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2299.PNG)<br>
