@@ -110,9 +110,19 @@ To modify the form, close it and return to the Data Entry screen. Double-touch t
 Then touch "Edit Sample Form".
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2320.PNG)<br>
+
+The Sample form is loaded in Form Designer. We first decide that the Sex field should appear above the Sick field. Touch the Sex field.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2321.PNG)<br>
+
+Its properties screen re-opens. At this point, the Prompt may be edited, but the Field Name may not be changed. The "Move Up", "Move Down", and "Delete" buttons have now become active. The Delete button requires a double-touch. Move Up and Move Down require a single touch. Touch the Move Up button.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2322.PNG)<br>
+
+The Sex and Sick controls have switched places.
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2323.PNG)<br>
+
+We decide to place the remaining Controls on a second page. Touch white space, scroll down, and touch "Insert Page Break".
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2324.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2325.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2326.PNG)<br>
