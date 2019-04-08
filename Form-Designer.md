@@ -123,6 +123,7 @@ The Sex and Sick controls have switched places.
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2323.PNG)<br>
 
 We decide to place the remaining Controls on a second page. Touch white space, scroll down, and touch "Insert Page Break".
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2324.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2325.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2326.PNG)<br>
