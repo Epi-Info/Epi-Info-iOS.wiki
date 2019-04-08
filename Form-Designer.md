@@ -159,11 +159,14 @@ To make this a one-page form, move each of the second-page fields up above the P
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2335.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2336.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2337.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2338.PNG)<br>
 
 One-page form:
 
-![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2338.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2339.PNG)<br>
+
+The template may be shared by email by tapping "Distribute Form Template".
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2311.PNG)<br>
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
