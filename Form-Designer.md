@@ -26,8 +26,17 @@ The name is placed in the view header.
 Tap the canvas again. Now there are options to add labels or controls to the form. First, select Label/Title.
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2297.PNG)<br>
+
+In the view that opens, there are fields for the Prompt Text (the label text that the user will see) and the Field Name. If the Field Name is blank, typing the Prompt Text and then pressing Done on the keyboard will copy the Prompt Text to the Field Name, removing all spaces and other illegal characters in the process.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2298.PNG)<br>
+
+The Move Up, Move Down, and Delete features will be available after saving and re-opening the control. Touch Save.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2299.PNG)<br>
+
+A representation of the Label is now shown on the Form Designer canvas.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2300.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2301.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2302.PNG)<br>
