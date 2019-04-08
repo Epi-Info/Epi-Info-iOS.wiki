@@ -151,11 +151,11 @@ Now Sick is shown on the second page.
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2331.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2332.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2333.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2334.PNG)<br>
 
 To make this a one-page form, move each of the second-page fields up above the Page Break. Then touch the Page Break to remove it.
 
-![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2333.PNG)<br>
-![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2334.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2335.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2336.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2337.PNG)<br>
