@@ -2,6 +2,8 @@
 
 The Epi Info iOS app will soon offer the user the ability to import data collected on other mobile devices.
 
+(For now, the sync file must have been encrypted on an iOS device. Decryption of Android-encrypted data is a planned feature.)
+
 Open an email with an attached sync (.epi7) file and touch the attachment to view it.
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Encrypted_Data_Import_IMG_2340.PNG)<br>
