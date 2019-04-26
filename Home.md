@@ -5,11 +5,9 @@
 2. [Store and Export Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Store-and-Export)
 3. [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
 
-### Coming Soon
+### Notable Recent Changes
 * [Creating Forms with Form Designer](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Form-Designer)
 * [Importing Encrypted Data (Sync) Files](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Importing-Sync-Files)
-
-### Notable Recent Changes
 * [Creating a Form from a Google Spreadsheet](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Creating-Forms-from-Google-Spreadsheets)
 
 ### Other Features
