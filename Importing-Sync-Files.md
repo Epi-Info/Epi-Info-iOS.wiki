@@ -32,5 +32,5 @@ Records that already exist on the form's data table (determined by the GlobalRec
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Encrypted_Data_Import_IMG_2347.PNG)<br>
 
-[Related: Creating Forms with Form Designer](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Form-Designer)
+[Related: Creating Forms with Form Designer](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Form-Designer)<br>
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
