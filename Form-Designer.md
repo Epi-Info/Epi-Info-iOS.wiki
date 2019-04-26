@@ -169,4 +169,5 @@ The template may be shared by email by tapping "Distribute Form Template".
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Form_Designer_IMG_2311.PNG)<br>
 
+[Related: Importing Encrypted Data (Sync) Files](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Importing-Sync-Files)<br>
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
