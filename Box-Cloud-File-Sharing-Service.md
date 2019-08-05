@@ -10,9 +10,9 @@ The Epi Info iOS app allows records to be stored on the Box cloud file sharing s
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_5.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_6.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_7.PNG)<br>
-![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_0.PNG)<br>
-![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_1.PNG)<br>
-![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_2.PNG)<br>
-![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_3.PNG)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_0.png)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_1.png)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_2.png)<br>
+![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_3.png)<br>
 
 Touch the up arrow in the top-right of the screen.
