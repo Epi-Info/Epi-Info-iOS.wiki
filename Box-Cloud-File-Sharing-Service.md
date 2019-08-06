@@ -5,7 +5,15 @@ The Epi Info iOS app allows records to be stored on the Box cloud file sharing s
 To use this service, from the main menu screen, touch the three-line icon to open the policies and logs menu screen.
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_0.PNG)<br>
+
+Notice the two buttons, "Connect to Box" and "Disconnect from Box". If there is no current connection, the Connect button will be enabled and the Disconnect button will be disabled. When there is a connection, Connect will be disabled and Disconnect will be enabled.
+
+Touch "Connect to Box".
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_1.PNG)<br>
+
+Enter Box credentials (email address and password) to log in.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_2.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_3.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_4.PNG)<br>
