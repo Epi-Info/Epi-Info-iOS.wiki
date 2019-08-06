@@ -6,7 +6,7 @@
 3. [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
 
 ### Notable Recent Changes
-* [Pushing Data to Box](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Form-Designer)
+* [Pushing Data to Box Cloud File Sharing Service](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Box-Cloud-File-Sharing-Service)
 * [Creating Forms with Form Designer](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Form-Designer)
 * [Importing Encrypted Data (Sync) Files](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Importing-Sync-Files)
 
