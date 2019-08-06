@@ -19,7 +19,13 @@ Enter Box credentials (email address and password) and touch "Authorize" to log 
 Touch "Grant Access to Box". This will grant the app on that device access to Box. Access will continue, even upon closing and re-opening the app, until the connection is actively disconnected.
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_3.PNG)<br>
+
+Connect is now disabled and Disconnect is now enabled.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_4.PNG)<br>
+
+Open a form for data entry. This example will use the Salmonellosis form that is included with Epi Info for Windows.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_5.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_6.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_7.PNG)<br>
