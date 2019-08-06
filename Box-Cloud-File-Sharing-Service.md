@@ -16,7 +16,7 @@ Enter Box credentials (email address and password) and touch "Authorize" to log 
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_2.PNG)<br>
 
-Touch "Grant Access to Box". This will grant the app on that device access to Box. Access will continue, even upon closing and re-opening the app, until the connection is actively disconnected.
+Touch "Grant access to Box". This will grant the app on that device access to Box. Access will continue, even upon closing and re-opening the app, until the connection is actively disconnected.
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_3.PNG)<br>
 
