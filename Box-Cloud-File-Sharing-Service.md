@@ -27,11 +27,29 @@ Connect is now disabled and Disconnect is now enabled.
 Open a form for data entry. This example will use the Salmonellosis form that is included with Epi Info for Windows.
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_5.PNG)<br>
+
+Upon opening a form, if a Box connection exists, the user is notified that submits, updates, and deletes will also take place on the Box service.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_6.PNG)<br>
+
+Box actions are recorded in the Activity Log along with local data table actions.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_7.PNG)<br>
+
+When submitting to Box, the app creates a parent folder called __EpiInfo.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_0.png)<br>
+
+Within __EpiInfo, the app creates a folder with the same name as the form whose data was sent to Box.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_1.png)<br>
+
+And within that folder, the app creates a text file for each record. The name of the file is the unique identifier for the record.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_2.png)<br>
+
+And example of a text file containing a single Salmonellosis record.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Web_Browser_3.png)<br>
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
