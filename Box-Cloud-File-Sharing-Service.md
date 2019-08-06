@@ -2,6 +2,8 @@
 
 The Epi Info iOS app allows records to be stored on the Box cloud file sharing service.
 
+To use this service, from the main menu screen, touch the three-line icon to open the policies and logs menu screen.
+
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_0.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_1.PNG)<br>
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_2.PNG)<br>
