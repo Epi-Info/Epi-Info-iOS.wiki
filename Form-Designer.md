@@ -1,6 +1,6 @@
 ### Creating Forms with Form Designer
 
-The Epi Info iOS app will soon offer the user the ability to create data collection forms with a Form Designer.
+The Epi Info iOS app offers the user the ability to create data collection forms with a Form Designer.
 
 To use this feature, navigate to the Enter Data screen and tap "Create Form with Form Designer".
 
