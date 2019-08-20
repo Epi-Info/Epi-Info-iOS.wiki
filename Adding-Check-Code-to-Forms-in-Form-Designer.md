@@ -19,8 +19,17 @@ To add Page Check Code, scroll down and touch a blank space on the form.
 Scroll the menu and select Check Code.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode01.PNG)<br>
+
+Check Code can execute at page load (Before) or when the user leaves the page (After). For now, the iOS app writes Check Code to execute Before data is entered on a page. Touch "Before".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode02.PNG)<br>
+
+Touch "IF-THEN-ELSE Statement".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode03.PNG)<br>
+
+Now I supply an IF Condition, a Then Action, and optionally an Else Action. I will build these one at a time. First touch the text area under "IF Condition".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode04.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode05.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode06.PNG)<br>
