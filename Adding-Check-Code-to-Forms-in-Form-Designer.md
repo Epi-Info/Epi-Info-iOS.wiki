@@ -12,7 +12,12 @@ The four errors I want to use Check Code to prevent are:
 
 I will begin by adding Page Check Code to DISABLE Onset Date unless Sick equals "Yes"; DISABLE Pregnant unless Sex equals "Female"; and DISABLE Age unconditionally. Then I will add Control Check Code to compute and populate Age; clear any checks in the mutually exclusive Things when another Thing is selected; and conditionally ENABLE, DISABLE, and CLEAR Onset Date and Pregnant.
 
+To add Page Check Code, scroll down and touch a blank space on the form.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode00.PNG)<br>
+
+Scroll the menu and select Check Code.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode01.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode02.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode03.PNG)<br>
