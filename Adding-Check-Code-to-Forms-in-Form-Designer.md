@@ -45,9 +45,21 @@ I start by selecting the variable name from the list.
 Then I use the Equals (=) button to add the Equals sign. And then I use the native keyboard to type the 1.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode06a.PNG)<br>
+
+Now that I have built the IF Condition, I am ready to add the THEN Action. After touching Save on the IF Condition screen, and then touching the text area under "THEN", I see the screen for building the THEN Action. It is similar to the IF Condition screen. I can type in the text area, and I can use the drop-down and buttons for shortcuts.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode06b.PNG)<br>
+
+I use the "ENABLE" button and the drop-down to make "ENABLE OnsetDate" the THEN Action.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode06c.PNG)<br>
+
+After touching Save on the THEN Action screen and then touching the text area under "ELSE", I see the screen for building the ELSE Action.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode06d.PNG)<br>
+
+I want to disable the Onset Date field if Sick is either missing or "No". So here I use the DISABLE button and the drop-down to make "DISABLE OnsetDate" the ELSE Action.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode07.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode08.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode09.PNG)<br>
