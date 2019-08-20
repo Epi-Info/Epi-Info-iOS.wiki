@@ -199,6 +199,9 @@ Save and Close everything, and then repeat these steps for the Age at Onset fiel
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode49.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode50.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode51.PNG)<br>
+
+Now I will create the Check Code to prevent multiple selections of the Thing Checkboxes.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode52.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode53.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode54.PNG)<br>
