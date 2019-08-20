@@ -112,8 +112,17 @@ Touch "Check Code View" to see the Check Code in a more readable format.
 The Check Code viewer can also be zoomed.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode21a.PNG)<br>
+
+Next I will ENABLE, DISABLE, and CLEAR Onset Date when the value of Sick changes. In Form Designer, touch the Sick control to open its setup screen. Then touch "Field Check Code".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode22.PNG)<br>
+
+Field Check Code can execute before the value is set, or after. For now, only After is available in this app. Touch "After".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode23.PNG)<br>
+
+Touch "IF-THEN-ELSE Statement".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode24.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode25.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode26.PNG)<br>
