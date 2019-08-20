@@ -160,7 +160,15 @@ Follow similar steps for the Sex Legal Values control to ENABLE, DISABLE, and CL
 Touch the Date of Birth control on the Form Designer screen to open its setup screen.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode37.PNG)<br>
+
+Touch "After".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode38.PNG)<br>
+
+The Check Code builder is a little different for the Date control. It allows the use of date math functions to assign values outside of IF-THEN-ELSE blocks. But I am more restrictive in this example and am creating conditions for computing age. Before executing the YEARS function, I will require both Date of Birth and Onset Date to be non-missing, otherwise I will CLEAR the value of Age.
+
+So touch "IF-THEN-ELSE Statement".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode39.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode40.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode41.PNG)<br>
