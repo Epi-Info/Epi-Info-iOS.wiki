@@ -185,7 +185,13 @@ I can use a combination of the drop-down, buttons, and typing to make this state
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode42.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode43.PNG)<br>
+
+And the ELSE Action is to clear the value of Age at Onset.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode44.PNG)<br>
+
+Save and Close everything, and then repeat these steps for the Age at Onset field.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode45.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode46.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode47.PNG)<br>
