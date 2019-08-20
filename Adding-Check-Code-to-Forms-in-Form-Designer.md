@@ -107,11 +107,11 @@ It can be zoomed by pinching.
 Touch "Check Code View" to see the Check Code in a more readable format.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode19.PNG)<br>
-![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode20.PNG)<br>
+![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode20a.PNG)<br>
 
 The Check Code viewer can also be zoomed.
 
-![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode21.PNG)<br>
+![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode21a.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode22.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode23.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode24.PNG)<br>
