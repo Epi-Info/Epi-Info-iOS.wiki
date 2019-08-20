@@ -1,6 +1,16 @@
 ### Adding Check Code to Forms in Form Designer
 
-The Epi Info iOS app allows the user to add some Check Code functions to forms created in the app..
+The Epi Info iOS app allows the user to add some Check Code functions to forms created in the app.
+
+To demonstrate this feature, I have created a short form that, without Check Code, would allow nonsensical data entry errors. I will use the app to add Checkcode that will prevent users from making these errors.
+
+The four errors I want to use Check Code to prevent are:
+1) Having a value for Onset Date when a subject is not sick.
+2) Having a value for Pregnant when a subject is not Female.
+3) Having a value for Age that does not align with Date of Birth.
+4) Having more than one of the mutually exclusive Thing 1, Thing 2, and Thing 3 selected at the same time.
+
+I will begin by adding Page Check Code to DISABLE Onset Date unless Sick equals "Yes"; DISABLE Pregnant unless Sex equals "Female"; and DISABLE Age unconditionally. Then I will add Control Check Code to compute and populate Age; clear any checks in the mutually exclusive Things when another Thing is selected; and conditionally ENABLE, DISABLE, and CLEAR Onset Date and Pregnant.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode00.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode01.PNG)<br>
