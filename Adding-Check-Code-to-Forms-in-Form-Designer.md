@@ -124,10 +124,27 @@ Field Check Code can execute before the value is set, or after. For now, only Af
 Touch "IF-THEN-ELSE Statement".
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode24.PNG)<br>
+
+The IF-THEN-ELSE block is built the same here as it was in Page Check Code. But this time, I add a second command to the ELSE Action: If Sick is not "Yes", then I want to DISABLE *and* CLEAR OnsetDate. I can use the <return> button to move the cursor to the next line before using the CLEAR button and the drop-down to write the CLEAR statement.
+
+Then touch "Save".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode25.PNG)<br>
+
+Touch "Save" again.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode26.PNG)<br>
+
+Touch "Close".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode27.PNG)<br>
+
+Touch "Close" again.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode28.PNG)<br>
+
+And finally, touch "Save" on the Yes/No control setup screen to store the Check Code.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode29.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode30.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode31.PNG)<br>
