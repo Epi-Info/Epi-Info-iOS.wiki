@@ -65,6 +65,9 @@ I want to disable the Onset Date field if Sick is either missing or "No". So her
 The IF Condition, THEN Action, and ELSE Action are all set and will be stored when I touch "Save".
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode08a.PNG)<br>
+
+I repeat this process for Sex and Pregnant.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode09.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode10.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode11.PNG)<br>
