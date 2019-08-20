@@ -170,8 +170,19 @@ The Check Code builder is a little different for the Date control. It allows the
 So touch "IF-THEN-ELSE Statement".
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode39.PNG)<br>
+
+On the IF Condition screen, I use the drop-down, the less than and greater than buttons, and the Missing button to represent the "DOB is not missing" condition in proper Check Code syntax.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode40.PNG)<br>
+
+Because DOB *and* OnsetDate are needed to compute Age, I need a second part of this IF Condition. So I use the AND button along with the drop-down and the less than, greater than, and Missing buttons to finish the condition.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode41.PNG)<br>
+
+If these conditions are met, the THEN Action is to ASSIGN the Age control the YEARS difference between the two date fields.
+
+I can use a combination of the drop-down, buttons, and typing to make this statement.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode42.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode43.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode44.PNG)<br>
