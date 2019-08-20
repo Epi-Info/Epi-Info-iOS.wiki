@@ -34,10 +34,16 @@ Now I supply an IF Condition, a Then Action, and optionally an Else Action. I wi
 
 This screen contains a text area to build and display the IF Condition. I can type in this area. And I can also use the drop-down list and buttons as shortcuts to typing.
 
-This IF-THEN-ELSE block will ENABLE Onset Date if Sick is "Yes" and DISABLE Onset Date otherwise. So the IF Condition is Sick being equal to "Yes". Yes/No fields have stored values of 1 and 2. So the condition I want to build is Sick = 1. I start by selecting the variable name from the list.
+This IF-THEN-ELSE block will ENABLE Onset Date if Sick is "Yes" and DISABLE Onset Date otherwise. So the IF Condition is Sick being equal to "Yes". Yes/No fields have stored values of 1 and 2. So the condition I want to build is Sick = 1.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode05.PNG)<br>
+
+I start by selecting the variable name from the list.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode06.PNG)<br>
+
+Then I use the Equals (=) button to add the Equals sign. And then I use the native keyboard to type the 1.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode06a.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode06b.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode06c.PNG)<br>
