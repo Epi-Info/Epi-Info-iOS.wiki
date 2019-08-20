@@ -156,10 +156,10 @@ Follow similar steps for the Sex Legal Values control to ENABLE, DISABLE, and CL
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode34.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode35.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode36.PNG)<br>
-![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode37.PNG)<br>
 
 Touch the Date of Birth control on the Form Designer screen to open its setup screen.
 
+![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode37.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode38.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode39.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode40.PNG)<br>
