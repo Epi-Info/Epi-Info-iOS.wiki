@@ -146,6 +146,9 @@ Touch "Close" again.
 And finally, touch "Save" on the Yes/No control setup screen to store the Check Code.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode29.PNG)<br>
+
+Follow similar steps for the Sex Legal Values control to ENABLE, DISABLE, and CLEAR the Pregnant Checkbox.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode30.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode31.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode32.PNG)<br>
@@ -154,6 +157,9 @@ And finally, touch "Save" on the Yes/No control setup screen to store the Check 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode35.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode36.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode37.PNG)<br>
+
+Touch the Date of Birth control on the Form Designer screen to open its setup screen.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode38.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode39.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode40.PNG)<br>
