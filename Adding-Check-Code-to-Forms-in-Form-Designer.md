@@ -78,8 +78,16 @@ When I repeat the process again to DISABLE Age, I want Age to always be disabled
 
 And I make "DISABLE" Age both the THEN Action and the ELSE Action.
 
+Touch Save to close the IF-THEN-ELSE builder.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode13.PNG)<br>
+
+Touch Close to close the Before Check Code screen.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode14.PNG)<br>
+
+Touch Close to exit the Check Code Builder.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode15.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode16.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode17.PNG)<br>
