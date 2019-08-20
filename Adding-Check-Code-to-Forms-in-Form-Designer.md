@@ -61,7 +61,10 @@ After touching Save on the THEN Action screen and then touching the text area un
 I want to disable the Onset Date field if Sick is either missing or "No". So here I use the DISABLE button and the drop-down to make "DISABLE OnsetDate" the ELSE Action.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode07.PNG)<br>
-![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode08.PNG)<br>
+
+The IF Condition, THEN Action, and ELSE Action are all set and will be stored when I touch "Save".
+
+![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode08a.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode09.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode10.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode11.PNG)<br>
