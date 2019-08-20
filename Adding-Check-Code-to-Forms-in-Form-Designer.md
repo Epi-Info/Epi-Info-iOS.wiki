@@ -89,11 +89,28 @@ Touch Close to close the Before Check Code screen.
 Touch Close to exit the Check Code Builder.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode15.PNG)<br>
+
+I can view the Template and Check Code from the Form Designer. Touch the blank space.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode16.PNG)<br>
+
+Scroll to the bottom of the menu and touch "Show Form Template".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode17.PNG)<br>
+
+This displays the XML Template file.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode18.PNG)<br>
+
+It can be zoomed by pinching.
+
+Touch "Check Code View" to see the Check Code in a more readable format.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode19.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode20.PNG)<br>
+
+The Check Code viewer can also be zoomed.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode21.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode22.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode23.PNG)<br>
