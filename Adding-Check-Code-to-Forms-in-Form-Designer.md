@@ -71,6 +71,9 @@ I repeat this process for Sex and Pregnant.
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode09.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode10.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode11.PNG)<br>
+
+When I repeat the process again to DISABLE Age, I want Age to always be disabled. So I enter an IF Condition that is always true, like 0 = 0.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode12.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode13.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode14.PNG)<br>
