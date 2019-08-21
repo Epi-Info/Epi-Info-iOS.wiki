@@ -205,12 +205,39 @@ Now I will create the Check Code to prevent multiple selections of the Thing Che
 Touch the Thing 1 Control.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode52.PNG)<br>
+
+Touch "Field Check Code".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode53.PNG)<br>
+
+Touch "After". (After one box is checked, the others will clear.)
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode54.PNG)<br>
+
+Touch "IF-THEN-ELSE Statement.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode55.PNG)<br>
+
+On the IF Condition screen, I use the drop-down and buttons to write:
+
+Thing1 = Yes/True
+
+"Yes/True" is represented by "(+)" in Check Code language.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode56.PNG)<br>
+
+The THEN Action when Thing1 is checked (=) is to clear the other two checkboxes.
+
+I use the CLEAR button and the drop-down to write this.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode57.PNG)<br>
+
+The IF Condition and THEN Action for Thing 1. There is no ELSE Action necessary for this condition so that field is simply let blank.
+ 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode58.PNG)<br>
+
+Close and Save all screens back to the Form Designer and repeat this process for Thing2 and Thing3.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode59.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode60.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode61.PNG)<br>
