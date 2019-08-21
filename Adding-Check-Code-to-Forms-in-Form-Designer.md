@@ -241,14 +241,37 @@ Close and Save all screens back to the Form Designer and repeat this process for
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode59.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode60.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode61.PNG)<br>
+
+Here is a view of the Form Template. The CheckCode attribute contains a long and difficult-to-read string of text now.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode62.PNG)<br>
+
+The next three screen shots show the Check Code view with Page and Control Check Code.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode63.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode64.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode65.PNG)<br>
+
+I open the form for data entry and see that it all works as desired.
+
+Selecting Yes for Sick enables the Onset Date field, and entering two dates computes and displays Age at Onset, while leaving that field disabled.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode66.PNG)<br>
+
+Clearing Onset Date clears Age at Onset.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode67.PNG)<br>
+
+Selecting "Female" enables the Pregnant checkbox.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode68.PNG)<br>
+
+Selecting "Male" disables and clears the Pregnant checkbox.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode69.PNG)<br>
+
+Selecting any "Thing" checkbox clears the other two.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode70.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode71.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode72.PNG)<br>
