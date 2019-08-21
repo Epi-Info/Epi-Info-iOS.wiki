@@ -248,7 +248,7 @@ Here is a view of the Form Template. The CheckCode attribute contains a long and
 
 The next three screen shots show the Check Code view with Page and Control Check Code.
 
-![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode63.PNG)<br>
+![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode63a.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode64.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode65.PNG)<br>
 
@@ -309,7 +309,7 @@ Then I can just use the drop-down to add AgeatOnset to the CLEAR statement.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode78.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode79.PNG)<br>
-![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode80.PNG)<br>
+![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode80a.PNG)<br>
 
 Now I can open the form for data entry and see that this new Check Code edit causes Age at Onset to clear when a non-Yes value of Sick is selected.
 
