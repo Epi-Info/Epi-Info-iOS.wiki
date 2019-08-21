@@ -273,10 +273,31 @@ Selecting "Male" disables and clears the Pregnant checkbox.
 Selecting any "Thing" checkbox clears the other two.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode70.PNG)<br>
+
+Here is a flaw in the Check Code I have written so far.
+
+I can select Yes for Sick, enabling Onset Date. Then I can select an Onset Date, computing and displaying Age at Onset. Then, If I change Sick to No, Onset Date is cleared and disabled, but the value for Age at Onset remains. This could lead to not-sick subjects having ages at onset, which would be bad data.
+
+So I need to go back and edit the Check Code for Sick to make non-Yes values CLEAR Age at Onset, as well as DISABLing and CLEARing Onset Date.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode71.PNG)<br>
+
+To do this, I tap the button to "Manage" this form. Then I touch "Edit Sample From".
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode72.PNG)<br>
+
+I touch the Sick control on the Form Designer and navigate back to the IF Builder screen.
+
+Because I already have an IF-THEN-ELSE block saved, I have the option to Edit. Touch Edit.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode73.PNG)<br>
+
+I see and touch the beginning of the IF-THEN-ELSE statement that I wrote earlier.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode74.PNG)<br>
+
+This displays what I wrote earlier. I need to add "CLEAR AgeatOnset" to the ELSE Action.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode75.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode76.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode77.PNG)<br>
