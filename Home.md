@@ -10,6 +10,9 @@
 * [Creating Forms with Form Designer](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Form-Designer)
 * [Importing Encrypted Data (Sync) Files](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Importing-Sync-Files)
 
+### Coming Soon
+* [Adding Intelligence (Check Code) to Forms with Form Designer](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Adding-Check-Code-to-Forms-in-Form-Designer)
+
 ### Other Features
 * [Creating a Form from a Google Spreadsheet](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Creating-Forms-from-Google-Spreadsheets)
 * [Legal Values, Yes/No, and Options](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Legal-Values,-YesNo,-and-Options-Controls)
