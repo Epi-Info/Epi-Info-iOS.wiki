@@ -310,6 +310,9 @@ Then I can just use the drop-down to add AgeatOnset to the CLEAR statement.
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode78.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode79.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode80.PNG)<br>
+
+Now I can open the form for data entry and see that this new Check Code edit causes Age at Onset to clear when a non-Yes value of Sick is selected.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode81.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode82.PNG)<br>
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
