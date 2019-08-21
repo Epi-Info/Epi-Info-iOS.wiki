@@ -315,4 +315,5 @@ Now I can open the form for data entry and see that this new Check Code edit cau
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode81.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode82.PNG)<br>
+<br>
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)<br>
