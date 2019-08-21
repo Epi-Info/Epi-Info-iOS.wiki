@@ -299,8 +299,14 @@ I see and touch the beginning of the IF-THEN-ELSE statement that I wrote earlier
 This displays what I wrote earlier. I need to add "CLEAR AgeatOnset" to the ELSE Action.
 
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode75.PNG)<br>
+
+I touch the ELSE Action field to enter the ELSE Action builder. I touch the text area and notice that the cursor is on the line below the "CLEAR OnsetDate" line. I can clear multiple fields with a single CLEAR statement. So I use backspace to move the cursor to the end of the previous line.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode76.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode77.PNG)<br>
+
+Then I can just use the drop-down to add AgeatOnset to the CLEAR statement.
+
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode78.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode79.PNG)<br>
 ![Check Code](https://github.com/zfj4/Epi-Info-iOS/blob/master/CheckCode80.PNG)<br>
