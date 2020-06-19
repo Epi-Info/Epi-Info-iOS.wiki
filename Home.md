@@ -5,10 +5,8 @@
 2. [Store and Export Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Store-and-Export)
 3. [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
 
-### Coming Soon
-* [More Functions for Moving Data To and From Box](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Reading-and-Writing-Box-Cloud-Files)
-
 ### Notable Recent Changes
+* [More Functions for Moving Data To and From Box](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Reading-and-Writing-Box-Cloud-Files)
 * [QR and UPC Code Scanning in Data Entry](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Scanning-Values-to-Data-Entry-Fields)
 
 ### Other Features
