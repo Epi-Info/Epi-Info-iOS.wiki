@@ -47,7 +47,7 @@ Touch the "up arrow" button to send records stored on the iPhone or iPad to a ce
 
 ![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9716.PNG)
 
-If the form has an associated cloud table, you will have the option of uploading to the cloud. If the device has internet connectivity, then you will have the option of creating and emailing an encrypted data file. Creating an encrypted data file for export to iTunes is always an option.
+If the form has an associated cloud table, you will have the option of uploading to the cloud. If the device has internet connectivity and if the device's native mail app is configured with at least one account, then you will have the option of creating and emailing an encrypted data file. Creating an encrypted data file for export to iTunes is always an option.
 
 ![Collect Data](https://github.com/zfj4/Epi-Info-iOS/blob/master/IMG_9722.PNG)
 
