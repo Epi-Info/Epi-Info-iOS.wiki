@@ -2,6 +2,11 @@
 
 The Epi Info iOS app allows records to be stored on the Box cloud file sharing service.
 
+> **Start with the Box Dashboard for best results**<br>
+> Epi Info's Box protocol is to have a folder caller __EpiInfo and a folder called __EpiInfoPhotos at the All Files root. Create these folders if they do not already exist.<br>
+> You should manually create a subfolder of __EpiInfo with the same name as your data collection form. The Epi Info iOS App will write JSON text files to this folder.<br>
+> If your data collection form has one or more Image Fields, you should also manually create a subfolder of __EpiInfoPhotos with the same name as your data collection form. The Epi Info iOS App will write image files to this folder.
+
 To use this service, from the main menu screen, touch the three-line icon to open the policies and logs menu screen.
 
 ![Form Designer](https://github.com/zfj4/Epi-Info-iOS/blob/master/Box_Phone_0.PNG)<br>
