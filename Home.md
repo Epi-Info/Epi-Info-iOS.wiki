@@ -5,15 +5,13 @@
 2. [Store and Export Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Store-and-Export)
 3. [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
 
-### Notable Recent Changes
-* [Pushing Data to Box Cloud File Sharing Service](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Box-Cloud-File-Sharing-Service)
-
-### Other Features
+### Notable Features
 * [More Functions for Moving Data To and From Box](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Reading-and-Writing-Box-Cloud-Files)
 * [QR and UPC Code Scanning in Data Entry](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Scanning-Values-to-Data-Entry-Fields)
 * [Adding Intelligence (Check Code) to Forms with Form Designer](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Adding-Check-Code-to-Forms-in-Form-Designer)
 * [Creating Forms with Form Designer](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Form-Designer)
 * [Importing Encrypted Data (Sync) Files](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Importing-Sync-Files)
+* [Pushing Data to Box Cloud File Sharing Service](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Box-Cloud-File-Sharing-Service)
 * [Creating a Form from a Google Spreadsheet](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Creating-Forms-from-Google-Spreadsheets)
 * [Legal Values, Yes/No, and Options](https://github.com/Epi-Info/Epi-Info-iOS/wiki/New-Legal-Values,-YesNo,-and-Options-Controls)
 * [Image Fields](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Forms-with-Image-Fields)
