@@ -6,6 +6,7 @@
 3. [Import and Analyze Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data)
 
 ### Notable Features
+* [Appending CSV Data to Form Data](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Appending-CSV-Data-to-Form-Data)
 * [More Functions for Moving Data To and From Box](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Reading-and-Writing-Box-Cloud-Files)
 * [QR and UPC Code Scanning in Data Entry](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Scanning-Values-to-Data-Entry-Fields)
 * [Adding Intelligence (Check Code) to Forms with Form Designer](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Adding-Check-Code-to-Forms-in-Form-Designer)
