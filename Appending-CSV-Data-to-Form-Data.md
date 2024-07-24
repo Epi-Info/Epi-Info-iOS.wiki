@@ -36,12 +36,18 @@ Touch "Use SQL Tool"<br><br>
 ![temp](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step14.png)<br><br>
 This opens a view with a large text area for SQL Code and buttons for Submit, Recall (previous submissions), and Clear. There is a question mark icon for help. Results are displayed below these buttons.<br><br>
 ![temp](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step15.png)<br><br>
+Select and insert the rows from hospital_or, which is the SQLite table created from the CSV file, into hospital_address, which is the SQLite table behind the Hospital_Address Form. The first column of tables associated with Forms is a Global Record Id. The CSV file does not contain this column so we create it with the uuid() function in the SELECT clause.<br><br>
 ![temp](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step16.png)<br><br>
+After the records have been inserted, return to the Hospital_Address Form and delete the temporary record.<br><br>
 ![temp](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step17.png)<br><br>
+Load it from the list of existing records and touch the Trash icon to delete it.<br><br>
 ![temp](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step18.png)<br><br>
+Confirm the deletion.<br><br>
 ![temp](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step19.png)<br><br>
 ![temp](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step20.png)<br><br>
+Only real records are now in the database.<br><br>
 ![temp](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step21.png)<br><br>
 ![temp](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step22.png)<br><br>
+These records can be edited and analyzed on the iOS device or packaged into a Sync File for transport to Epi Info 7 for Windows.<br>
 
 [Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)
