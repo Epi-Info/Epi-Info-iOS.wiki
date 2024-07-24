@@ -1,6 +1,8 @@
 ### Appending CSV Data to Form Data
 
-Sometimes we have data stored in a format other than Epi Info that we need to add to an Epi Info form's data. This tutorial assumes a form called Hospital_Address and a CSV dataset called Hospital_or.csv. Each has the same column names in the same order.
+Sometimes we have data stored in a format other than Epi Info that we need to add to an Epi Info form's data. This tutorial assumes a form called Hospital_Address and a CSV dataset called Hospital_or.csv. Each has the same column names in the same order.<br>
+
+First email the Form Template (XML) and CSV file to an address that can be opened from the iOS device. These steps are described in greater detail [here](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Data-Collection) and [here](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Import-and-Analyze-Data), and are briefly included below.<br><br>
 
 ![Hospital_Address.xml Form Template](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step0.png)<br><br>
 More text<br><br>
@@ -27,4 +29,4 @@ More text<br><br>
 ![temp](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step21.png)<br><br>
 ![temp](https://github.com/zfj4/Epi-Info-iOS/blob/master/Append_Data_Step22.png)<br><br>
 
-[The Epi Info iOS app allows records to be stored on the Box cloud file sharing service.](https://github.com/Epi-Info/Epi-Info-iOS/wiki/Box-Cloud-File-Sharing-Service)
+[Home](https://github.com/Epi-Info/Epi-Info-iOS/wiki/)
